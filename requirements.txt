@@ -1,0 +1,6 @@
+streamlit
+deepface
+opencv-python-headless
+tf_keras
+numpy
+Pillow
